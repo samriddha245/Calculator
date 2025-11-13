@@ -1,0 +1,88 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f0ff00;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calculator {
+    background-color: grey;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.display {
+    width: 95%;
+    height: 50px;
+    text-align: right;
+    font-size: 2em;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 2px solid #000000;
+    border-radius: 10px;
+    background-color: #fafafa;
+    color: black;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.btn {
+    font-size: 1.5em;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.1s ease, background-color 0.3s;
+    color: black;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.btn:nth-child(odd) {
+    background-color: black
+}
+
+.btn:nth-child(4n+1) {
+    background-color: white;
+}
+
+.btn:nth-child(4n+2) {
+    background-color:white;
+}
+
+.btn:nth-child(4n+3) {
+    background-color: white;
+}
+
+.btn:nth-child(4n+4) {
+    background-color: white;
+}    
+.equals {
+    background-color: white;
+    color: black;
+    grid-column: span 2;
+}
+
+.equals:hover {
+    background-color: green;
+}
+
+.backspace {
+    background-color: #DC143C; /* Crimson */
+    color: black;
+}
